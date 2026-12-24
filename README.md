@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [30DaysofWebDEV/DSC-30-Days-of-Web](https://github.com/30DaysofWebDEV/DSC-30-Days-of-Web). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # DSC-30-Days-of-Web 💻
 
  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge" alt="PRs Welcome" /> <a href="https://github.com/30DaysofWebDEV/DSC-30-Days-of-Web/pulls" target="_blank">
